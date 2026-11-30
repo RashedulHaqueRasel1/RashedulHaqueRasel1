@@ -1,104 +1,64 @@
-![Rashedul Haque Rasel](https://i.ibb.co/CVmV26M/Rashedul-Haque-5.png)
-
-# Rashedul Haque Rasel
-
-**Full-Stack Software Engineer | Frontend Developer @ ScaleUp Ads Agency**
-
-📍 Dhaka, Bangladesh &nbsp;·&nbsp; ✉️ rashedulhaquerasel1@gmail.com &nbsp;·&nbsp; [Portfolio](https://rhrasel-portfolio-v1.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rashedul-haque-rasel/) &nbsp;·&nbsp; [GitHub](https://github.com/RashedulHaqueRasel1)
-
----
-
-## About
-
-Full-stack software engineer with 2+ years of experience building production web applications end to end — from user-facing interfaces to APIs, payments, and real-time systems. Currently a Frontend Developer at ScaleUp Ads Agency, shipping client-facing products with React and Next.js.
-
-My work spans e-commerce, real estate technology, and education platforms. I care about clean architecture, performance, and shipping products that actually get used — 15+ projects delivered, 132 public repositories on GitHub.
-
----
-
-## What I Do
-
-- **Frontend Engineering** — Production React / Next.js applications with TypeScript, state management with Redux and Zustand, and responsive, accessible UI with Tailwind CSS.
-- **Backend & APIs** — REST APIs and real-time systems with Node.js, Express, and Socket.io; authentication with JWT; data with MongoDB and PostgreSQL.
-- **Product Engineering** — Payment integration with Stripe, third-party API integration (IDX Broker MLS, Follow Up Boss CRM), SEO, and performance optimization.
-- **Full-Stack Delivery** — Taking products from idea to production: architecture, implementation, deployment on Vercel, and iteration based on real usage.
-
----
-
-## Selected Work
-
-### ScubaLife — Scuba Diving & E-Commerce Platform
-E-commerce platform for a scuba diving business, with Stripe payments and real-time features. Performance score 98/100.
-
-**Tech:** Next.js · Stripe · WebSocket &nbsp;|&nbsp; 🔗 [scubalife.net](https://scubalife.net)
-
-### The Miami Condo Source — Luxury Real Estate Platform
-Real estate platform with live MLS listings via IDX Broker, Follow Up Boss CRM integration, and SEO.
-
-**Tech:** Next.js · IDX Broker MLS API · Follow Up Boss CRM &nbsp;|&nbsp; 🔗 [themiamicondosource.com](https://themiamicondosource.com)
-
-### MCQ BD — HSC & Admission Test Preparation *(in progress)*
-Full-stack exam preparation platform — a React Native app with a Node.js / Express / MongoDB backend, real-time features, and gamified learning.
-
-**Tech:** React Native · Node.js · Express · MongoDB · Socket.io
-
-### Anatomy Lab 3D — Interactive Anatomy Learning
-Interactive 3D anatomy learning platform covering 16 surgical procedures.
-
-### Open Source — NPM Packages
-- **smart-pdf-js**
-- **env-secret**
-
-👉 More on my portfolio: [rhrasel-portfolio-v1.vercel.app](https://rhrasel-portfolio-v1.vercel.app/)
-
----
-
-## Tech Stack
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-**Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=RashedulHaqueRasel1&show_icons=true&theme=tokyonight&hide_border=false" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RashedulHaqueRasel1&theme=tokyonight&hide_border=false" alt="GitHub streak" />
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Rashedul+Haque+Rasel;Full-Stack+Software+Engineer;const+stack+%3D+%5B%22React%22%2C+%22Next.js%22%2C+%22Node.js%22%5D;I+turn+ideas+into+production+web+apps" alt="Typing SVG" /></a>
 </p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RashedulHaqueRasel1&theme=tokyonight&hide_border=false&layout=compact" alt="Top languages" />
-
----
-
-## Let's Connect
-
-<p>
+<p align="center">
   <a href="https://rhrasel-portfolio-v1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/rashedul-haque-rasel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/Rashedul.haque.Rase1"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://github.com/RashedulHaqueRasel1"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:rashedulhaquerasel1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p><em>“Coding is my hobby — growth is my commitment.”</em></p>
+---
+
+<h3 align="center">👋 Hello, I'm Rasel</h3>
+
+<p align="center">
+I'm a full-stack software engineer from Dhaka, Bangladesh, building production web applications end to end — interfaces, APIs, payments, and real-time systems. Currently a Frontend Developer at <strong>ScaleUp Ads Agency</strong>.
+<br><br>
+💼 <strong>2+ years</strong> experience &nbsp;·&nbsp; 🚀 <strong>15+ projects</strong> delivered &nbsp;·&nbsp; 📦 <strong>132 public repos</strong> &nbsp;·&nbsp; 📍 Dhaka, Bangladesh
+</p>
+
+---
+
+### 🛠️ My Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&theme=dark" alt="Frontend" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase&theme=dark" alt="Backend" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma&theme=dark" alt="Tools" />
+</p>
+
+---
+
+### 🚀 What I've Built
+
+| Project | Description | Stack | Live |
+|---|---|---|---|
+| **ScubaLife** | Scuba diving + e-commerce platform with Stripe payments & real-time features — Performance 98/100 | Next.js, Stripe, WebSocket | [scubalife.net](https://scubalife.net) |
+| **The Miami Condo Source** | Luxury real estate platform — live MLS listings, CRM & SEO | Next.js, IDX Broker API, Follow Up Boss | [themiamicondosource.com](https://themiamicondosource.com) |
+| **MCQ BD** *(in progress)* | HSC & admission test prep platform — React Native app + Node/Mongo backend | React Native, Node.js, MongoDB | — |
+| **Anatomy Lab 3D** | Interactive 3D anatomy learning — 16 surgical procedures | — | — |
+| **NPM Packages** | `smart-pdf-js`, `env-secret` | JavaScript | — |
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RashedulHaqueRasel1&show_icons=true&theme=dracula&hide_border=false" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RashedulHaqueRasel1&theme=dracula&hide_border=false" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RashedulHaqueRasel1&theme=dracula&hide_border=false&layout=compact" alt="Top languages" />
+</p>
+
+---
+
+<p align="center">💡 <em>“Coding is my hobby — growth is my commitment.”</em></p>
+<p align="center">📫 <strong>rashedulhaquerasel1@gmail.com</strong> &nbsp;·&nbsp; Let's build something great together.</p>
